@@ -49,3 +49,20 @@ All data sources are the CSV files exported in Part B.
 - View 3: last_7_days_pct, shows 76.14
 - Filter / sort: none
 - Colour: all three numbers grey; no red, because W5 shows overall figures, not a single problem cell
+
+## Dashboard Assembly
+- Size: fixed, 1200 x 768 pixels
+- Title text box (top): Blinkit Delivery SLA Diagnostic - Sub-10-Minute Compliance
+- Layout, top to bottom: W5 headline numbers; W1 daily trend; W2 and W3 side by side; W4 category
+- Colour rule: red marks a problem (lowest day, bottleneck cells, weakest category); grey is used for everything else, in all five worksheets
+- City filter: applied to W2 only
+- W3 is excluded from the city filter. Reason: W3 ranks the worst cells across all cities, and filtering by city would turn it into a ranking inside one city and hide a worse cell elsewhere.
+- Filter reach: the city filter does not reach W1, W3, W4 or W5.
+- Interaction: clicking a bar in W2 filters W3 to that cell. After clicking Whitefield - Lunch, W3 shows that one cell at 42.63.
+
+## Story (5 points)
+1. Headline: compliance is 79.01%, just under the 80% target. View: W5. Annotation: "Overall: 79.01%".
+2. Trend: the last 7 days are at 76.14%, and the lowest day was 2026-10-31 at 72.86%. View: W1. Annotation: "Lowest day: 72.86%" and "Last 7 days: 76.14%".
+3. Where it breaks: three cells are far below target: Whitefield - Lunch 42.63, Andheri - Evening 48.49, Koramangala - Evening 59.54. View: W2. Annotation: the three bars highlighted in red.
+4. How deep it goes: W3 lets the viewer widen from the worst 3 cells to the worst 5, and click one cell to isolate it. View: W3. Annotation: "Worst N, N = 3 by default".
+5. Category: Fruits & Vegetables is the weakest category at 62.4%. View: W4. Annotation: "Fruits & Vegetables: 62.4%" in red.
