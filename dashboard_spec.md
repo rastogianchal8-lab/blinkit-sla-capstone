@@ -21,3 +21,30 @@ All data sources are the CSV files exported in Part B.
 - Filter / sort: sort cell_label ascending by compliance_pct
 - Annotations: none
 - Values displayed (highlighted): Whitefield - Lunch 42.63; Andheri - Evening 48.49; Koramangala - Evening 59.54
+
+## W3 Worst N
+- Data source: cluster_band_cells.csv (same as W2)
+- Parameter: N, integer, current value 3, allowed range 3 to 7
+- Columns shelf: compliance_pct
+- Rows shelf: cell_label
+- Marks card: bar; colour red; mark labels shown
+- Filter / sort: Top-and-Bottom filter on cell_label, Bottom N by compliance_pct, using parameter N; sorted ascending
+- Annotations: none
+- Values displayed: at N = 3: Whitefield - Lunch 42.63, Andheri - Evening 48.49, Koramangala - Evening 59.54. At N = 5: those three plus Powai - Evening 74.26 and Powai - Lunch 77.87
+
+## W4 Category
+- Data source: category_compliance.csv
+- Columns shelf: compliance_pct
+- Rows shelf: category
+- Marks card: bar; Fruits & Vegetables red, the other four categories grey; mark labels shown
+- Filter / sort: sorted ascending by compliance_pct
+- Annotations: none
+- Values displayed: Fruits & Vegetables 62.4; Household 81.63; Snacks & Beverages 83.56; Personal Care 84.57; Dairy & Bread 84.74
+
+## W5 Big Numbers
+- Data source: kpi_summary.csv
+- Three separate views, each with a text mark, enlarged font, no axes
+- View 1: overall_compliance_pct, shows 79.01
+- View 2: first_7_days_pct, shows 80.97
+- View 3: last_7_days_pct, shows 76.14
+- Filter / sort: none
