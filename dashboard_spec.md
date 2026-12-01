@@ -48,3 +48,4 @@ All data sources are the CSV files exported in Part B.
 - View 2: first_7_days_pct, shows 80.97
 - View 3: last_7_days_pct, shows 76.14
 - Filter / sort: none
+- Colour: all three numbers grey; no red, because W5 shows overall figures, not a single problem cell
