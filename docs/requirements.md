@@ -23,7 +23,7 @@ Owners of official numbers: the data team owns delivery times, and the operation
 
 ### Playback
 
-The director asked me for a real-time dashboard showing every late order. After thinking about her answers, I believe what she really needs is to know which dark-store clusters are failing the 10-minute promise, and at which hours, so she can decide where to add riders. She only looks at this weekly and can't act daily, so real-time isn't needed. I will build a weekly view of on-time compliance by cluster and hour band, checked against her 80% target.
+The director asked me for a real-time dashboard showing every late order. After thinking about her answers, I believe what she really needs is to know which dark-store clusters are failing the 10-minute promise, and at which hours, so she can decide where to add riders. She checks this once a week and can't act every day, so real-time isn't necessary. I will build a weekly view of compliance for each cluster and hour band, compared with her 80% target.
 
 ## 3. Ask → Need → Build
 
